@@ -1,6 +1,8 @@
 # Spec2Sprint Agent
 
-Spec2Sprint Agent is a reproducible multi-agent project that turns rough product specs into sprint-ready engineering plans.
+Spec2Sprint Agent is a public, reproducible multi-agent project that turns rough product specs into sprint-ready engineering plans.
+
+It is designed for GitHub users who want to clone the repository, run the workflow locally, inspect deterministic outputs, and optionally connect their own OpenAI-compatible model endpoint.
 
 ## What It Solves
 
@@ -81,10 +83,11 @@ spec2sprint-agent/
     report.py          # Markdown/JSON rendering
     cli.py             # Command-line interface
   examples/
-    feature_request.md # Example product spec
+    feature_request.md        # Example product spec
+    sample_sprint_plan.md     # Example Markdown output
+    sample_sprint_plan.json   # Example JSON output
   tests/
     test_workflow.py   # Reproducible workflow tests
-  ACTIVITY_SUBMISSION.md
   README.md
 ```
 
